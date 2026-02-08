@@ -1,0 +1,20 @@
+:root {
+  /* Color Palette */
+  --color-pink-baby: #ffccd5;
+  --color-pink-blush: #ffb7c5;
+  --color-rose-pastel: #ff9ebb;
+  --color-white-soft: #fff0f5;
+  --color-lavender-hint: #e6e6fa;
+  --color-text-main: #592e38;
+  --color-text-highlight: #d63384;
+  --color-glass: rgba(255, 255, 255, 0.6);
+  --color-glass-border: rgba(255, 255, 255, 0.8);
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(255, 183, 197, 0.3);
+  --shadow-hover: 0 8px 30px rgba(255, 158, 187, 0.5);
+
+  /* Fonts */
+  --font-cursive: 'Great Vibes', cursive;
+  --font-sans: 'Quicksand', sans-serif;
+}
